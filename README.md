@@ -1,1 +1,1 @@
-# CVE-Monitor-Releases
+# PatchWarden-Releases
